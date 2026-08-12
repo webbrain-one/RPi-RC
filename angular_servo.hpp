@@ -3,6 +3,7 @@
 class Servo {
 	public:
 		Servo(int pi, int pin);
+		virtual ~Servo();
 		int getPulseWidth();
 		void setPulseWidth(int pulseWidth);
 

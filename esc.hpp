@@ -5,6 +5,7 @@
 class ESC : public AngularServo {
 	public:
 		ESC(int pi, int pwmPin, int fullRevThrottle, int fullFwdThrottle, int minPulseWidthUs, int maxPulseWidthUs, int powerPin, int neutralThrottle, float minFwdThrottle, float minRevThrottle);
+		virtual ~ESC();
 		void turnOn();
 		void turnOff();
 		void setThrottleRaw(double throttle);

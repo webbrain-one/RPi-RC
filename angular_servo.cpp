@@ -23,6 +23,10 @@ Servo::Servo(int pi, int pin) {
     }
 }
 
+Servo::~Servo() {
+    setPulseWidth(0);
+}
+
 int Servo::getPulseWidth() {
     int rc = get_servo_pulsewidth(__pi, __pin);
     if (rc < 0) {

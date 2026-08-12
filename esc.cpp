@@ -26,6 +26,10 @@ ESC::ESC(int pi, int pwmPin, int fullRevThrottle, int fullFwdThrottle, int minPu
     }
 }
 
+ESC::~ESC() {
+    turnOff();
+}
+
 void ESC::turnOn() {
     cout << "Powering on ESC" << endl;
     int rc = gpio_write(__pi, __powerPin, 1);
